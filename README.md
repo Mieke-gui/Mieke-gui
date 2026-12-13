@@ -19,7 +19,7 @@ HTML, CSS, JavaScript, React, Java, Spring Boot e Scrum.
 
 📂 [tokio-full-stack](https://github.com/Mieke-gui/tokio-full-stack): atividades do curso, cada uma com seu README.
 
-Também estou aprendendo inglês, do zero.
+Também estou retomando o inglês, que já estudei por 2 anos.
 
 ## Em construção
 
